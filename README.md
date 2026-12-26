@@ -1,7 +1,5 @@
 <p align="center">
   <img src="./capa.png" width="300" alt="Capa do Podcast Código & Futuro" />
-</p>
-
 <p align="center">
   <a href="https://dio.me/">
     <img src="https://img.shields.io/badge/DIO-Desafio_de_Projeto-28DA77?logo=youtube" alt="DIO - Desafio de Projeto" />
