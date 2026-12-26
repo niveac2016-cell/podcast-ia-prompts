@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/cover.png" width="300" alt="Capa do Podcast Código & Futuro" />
+  <img src="./capa.png" width="300" alt="Capa do Podcast Código & Futuro" />
 </p>
 
 <p align="center">
