@@ -11,10 +11,9 @@
   <strong>🎧 Preview do Podcast</strong>
 </p>
 
-<div align="center">
-  <audio src="output/podcast_editado.mp3" controls title="Podcast editado"></audio>
+<<div align="center">
+  <audio src="podcast_editado.mp3" controls title="Podcast editado"></audio>
 </div>
-
 # 🎙️ Podcast Gerado por I.A.s — Tecnologia e Inteligência Artificial
 
 > ℹ️ **Nota:** Este repositório foi desenvolvido como entrega de desafio de projeto da [DIO](https://dio.me/), aplicando uma esteira de prompts para criar um episódio completo de podcast utilizando ferramentas de Inteligência Artificial.
