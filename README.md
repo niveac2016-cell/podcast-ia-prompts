@@ -70,5 +70,5 @@ Projeto com o objetivo de produzir um episódio de podcast do zero — do roteir
 ## 👨‍💻 Autor
 
 - **Nome:** Seu Nome Aqui
-- **GitHub:** [seu-usuario](https://github.com/seu-usuario)
-- **LinkedIn:** [seu-linkedin](https://www.linkedin.com/in/seu-linkedin)
+- **GitHub:** [https://github.com/niveac2016-cell)
+- **LinkedIn:** [www.linkedin.com/in/nivea-polaro-4631bb403)
